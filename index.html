@@ -182,7 +182,7 @@ body{font-size:1.02rem}
   <header class="hero">
     <div>
       <h2 class="big">እወድሃለሁ!</h2>
-      <p class="sub">ይህ ሁሉ ላንተ ብቻ የተዘጋጀ ነው። ለምን? ምክንያቱም ትወደዳለህ።</p>
+      <p class="sub">ይህ ሁሉ ላንተ ብቻ የተዘጋጀ ነው። ለምን? ምክንያቱም አፈቅርህለው!</p>
       <a class="btn b go" href="#memories">ወደ ማስረጃዎቹ ውረድ ↓</a>
     </div>
     <div class="id" aria-label="የፍቅር መታወቂያ">
@@ -191,7 +191,7 @@ body{font-size:1.02rem}
       <div class="row"><b>ማዕረግ</b><span>የልቤ ንጉስ</span></div>
       <div class="row"><b>ሁኔታ</b><span>በጣም የተወደደ</span></div>
       <div class="row"><b>የሚያልፈው</b><span>በጭራሽ</span></div>
-      <div class="row"><b>ባለቤት</b><span id="owner"></span></div>
+      <div class="row"><b>ባለቤት</b><span id="owner">ኤልሮኢ</span></div>
       <div class="stamp">የጸደቀ</div>
     </div>
   </header>
@@ -201,7 +201,7 @@ body{font-size:1.02rem}
   <section id="memories">
     <div class="sec">
       <h2 class="h">የማስረጃ ክፍል</h2>
-      <p class="lead">አንተ ምን ያህል የተወደድክ መሆንህን የሚያሳዩ አምስት ማስረጃዎች። ለማጉላት ንካቸው።</p>
+      <p class="lead">ለማስታወሻ ከ ሚስትክ!።</p>
       <div class="wall" id="wall"></div>
     </div>
   </section>
@@ -220,7 +220,7 @@ body{font-size:1.02rem}
   <section>
     <div class="sec meter">
       <h2 class="h">የፍቅር መለኪያ</h2>
-      <p class="lead">ቁልፉን ደጋግመህ ንካ። ምን ያህል እንደምወድህ እንይ።</p>
+      <p class="lead">ቁልፉን ደጋግመህ ንካ። ምን ያህል እንደምወድህ ተመልከት።</p>
       <div class="mbar" id="mbar"><div class="mfill" id="mfill"></div><div class="mnum" id="mnum">0%</div></div>
       <p class="mmsg" id="mmsg" aria-live="polite">ገና አልተጀመረም።</p>
       <button class="btn o" id="charge">ፍቅር ሙላ</button>
@@ -239,7 +239,7 @@ body{font-size:1.02rem}
     <div class="sec" style="display:grid;gap:3.4rem">
       <div>
         <h2 class="h">የቅሬታ ሳጥን</h2>
-        <p class="lead">በኔ ላይ ቅሬታ አለህ? እዚህ ጻፈው።</p>
+        <p class="lead">በኔ ላይ ቅሬታ አለህ? እዚህ ላይ ጻፈው።</p>
         <div class="box">
           <textarea id="comp" placeholder="ቅሬታህን እዚህ ጻፍ…" aria-label="ቅሬታ"></textarea>
           <button class="btn b" id="send">አስገባ</button>
@@ -290,9 +290,9 @@ body{font-size:1.02rem}
    GitHub Pages is case-sensitive: photos/1.jpg ≠ photos/1.JPG. */
 const CFG = {
   him: "የኔ ንጉስ",          // his name or nickname (shown on the ID card)
-  from: "የአንቺ ስም",        // your name (ID card owner + chat header)
-  photos: ["photos/1.jpg","photos/2.jpg","photos/3.jpg","photos/4.jpg","photos/5.jpg"],
-  captions: ["ማስረጃ 1: ሳቅህ","ማስረጃ 2: እይታህ","ማስረጃ 3: ዘይቤህ","ማስረጃ 4: እኛ","ማስረጃ 5: አንተ ብቻ"],
+  from: "ኤልሮኢ",        // your name (ID card owner + chat header)
+  photos: ["photos1.jpg","photos2.jpg","photos3.jpg","photos4.jpg","photos5.jpg"],
+  captions: ["LOVE:","LOVE: ","LOVE","LOVE","LOVE"],
   stamps: ["የጸደቀ","እውነት ነው","ተረጋግጧል","ያለ ጥርጥር","ውድቅ አይሆንም"],
   /* Chat bubbles, one per string. Use \n for a line break inside a bubble. */
   letter: [
@@ -302,7 +302,7 @@ const CFG = {
     "አንተን ከሌላ ሰው ጋር አልቀይርም። በደስታም በችግርም አብረን መሆን፣ መሳቅና መደጋገፍ እፈልጋለሁ።",
     "እንደገና የመምረጥ እድል ቢኖረኝ እንኳን አንተን ነው የምመርጠው። ከቃላት በላይ እወድሃለሁ።"
   ],
-  final: "ዛሬም ሁሌም እወድሃለሁ።"
+  final: "ዛሬም ሁሌም እወድሃለሁ ደሞ 11 ልጅ እስክንወልድ እንዴት እንደቸኮልኩልህ ብታይ!።"
 };
 
 const $ = s => document.querySelector(s);
