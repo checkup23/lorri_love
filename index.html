@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#2748ff">
+<meta property="og:title" content="ለአንተ የተዘጋጀ ትንሽ ስጦታ ★">
+<meta property="og:description" content="ቀስ ብለህ ክፈተው።">
+<title>ለአንተ ★</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💙%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Noto+Sans+Ethiopic:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#e6e2da;--ink:#121212;--blue:#2748ff;--orange:#ff5a1f;--white:#fffdf8;--sun:#ffd23f;
+--head:"Archivo Black","Noto Sans Ethiopic",Impact,sans-serif;
+--body:"Space Grotesk","Noto Sans Ethiopic",system-ui,sans-serif;
+--hard:6px 6px 0 var(--ink);--bd:3px solid var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);font-size:1.1rem;line-height:1.65;color:var(--ink);background:var(--paper);overflow-x:hidden;color-scheme:light}
+body.locked{overflow:hidden}
+button,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+#bar{position:fixed;top:0;left:0;width:100%;height:6px;z-index:60;transform:scaleX(0);transform-origin:0 50%;background:var(--orange);border-bottom:2px solid var(--ink)}
+.btn{display:inline-block;font-family:var(--head);font-size:1.1rem;line-height:1.3;padding:.75rem 1.4rem;background:var(--sun);border:var(--bd);box-shadow:var(--hard);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--ink)}
+.btn.o{background:var(--orange);color:var(--white)}
+.btn.b{background:var(--blue);color:var(--white)}
+.btn.w{background:var(--white)}
+
+/* loader cover */
+#cover{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:1.2rem;background:var(--blue);transition:transform .8s cubic-bezier(.7,0,.2,1)}
+#cover.gone{transform:translateY(-105%)}
+.win{width:min(30rem,100%);background:var(--white);border:var(--bd);box-shadow:10px 10px 0 var(--ink)}
+.win .tt{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:var(--white);padding:.4rem .8rem;font-size:.95rem}
+.win .bd{padding:1.6rem 1.3rem 1.8rem;display:grid;gap:1.1rem}
+.win h1{font-family:var(--head);font-size:clamp(1.3rem,5vw,1.7rem);line-height:1.35}
+.track{height:2rem;border:var(--bd);background:var(--paper);overflow:hidden}
+.fill{height:100%;width:0;background:repeating-linear-gradient(135deg,var(--orange) 0 14px,#ff7b47 14px 28px);transition:width .6s ease-out}
+.status{min-height:1.7em;font-weight:500}
+.err{color:#c0170b;font-weight:700}
+#fix{display:none}
+
+/* hero */
+.hero{min-height:100svh;padding:3.5rem 1.2rem 4rem;display:grid;align-content:center;gap:2.4rem;max-width:68rem;margin:0 auto}
+@media(min-width:860px){.hero{grid-template-columns:1.2fr .8fr;align-items:center}}
+.hero h2.big{font-family:var(--head);font-size:clamp(3rem,13vw,7.5rem);line-height:1.05;text-wrap:balance;color:var(--blue);text-shadow:4px 4px 0 var(--ink)}
+.hero p.sub{font-size:1.35rem;font-weight:700;max-width:26rem;margin-top:1.2rem}
+.hero .go{margin-top:2rem}
+.id{width:min(22rem,100%);background:var(--white);border:var(--bd);box-shadow:var(--hard);rotate:3deg;justify-self:center;transition:rotate .3s}
+.id:hover{rotate:0deg}
+.id .top{background:var(--orange);color:var(--white);font-family:var(--head);padding:.6rem 1rem;border-bottom:var(--bd);font-size:1.05rem}
+.id .row{display:grid;grid-template-columns:7.2rem 1fr;gap:.6rem;padding:.55rem 1rem;border-bottom:2px dashed #12121255;font-size:1rem}
+.id .row b{font-weight:700;color:#555}
+.id .row span{font-weight:700}
+.id .stamp{display:inline-block;margin:1rem;padding:.2rem .8rem;border:3px solid var(--blue);color:var(--blue);font-family:var(--head);rotate:-8deg}
+.tick{overflow:hidden;white-space:nowrap;background:var(--ink);color:var(--sun);border-block:var(--bd);font-family:var(--head);padding:.6rem 0}
+.tick div{display:inline-block;padding-left:100%;animation:tick 22s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+
+/* sections */
+section{padding:clamp(3.5rem,9vw,6rem) 1.2rem}
+.sec{max-width:60rem;margin:0 auto}
+h2.h{font-family:var(--head);font-size:clamp(1.9rem,7vw,3.2rem);line-height:1.2}
+.lead{margin:.6rem 0 2.4rem;font-weight:500;max-width:34rem}
+.bg-blue{background:var(--blue);color:var(--white);border-block:var(--bd)}
+.bg-sun{background:var(--sun);border-block:var(--bd)}
+.bg-ink{background:var(--ink);color:var(--white)}
+.rv{opacity:0;translate:0 26px;transition:opacity .7s ease var(--dl,0s),translate .7s ease var(--dl,0s)}
+.rv.in{opacity:1;translate:0 0}
+
+/* evidence photos */
+.wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));gap:2rem 1.6rem}
+.pol{position:relative;background:var(--white);color:var(--ink);border:var(--bd);box-shadow:var(--hard);padding:.6rem .6rem 0;cursor:zoom-in;transition:opacity .7s ease var(--dl,0s),translate .7s ease var(--dl,0s),rotate .25s}
+.pol:nth-child(odd){rotate:-1.2deg}.pol:nth-child(even){rotate:1.4deg}
+.pol:hover,.pol:focus-visible{rotate:0deg;outline-offset:6px}
+.ph{aspect-ratio:4/5;background:repeating-linear-gradient(45deg,#d4d0c7 0 10px,#e6e2da 10px 20px);border:2px solid var(--ink);display:grid;place-items:center;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.miss::after{content:"★";font-size:3.4rem;color:#12121255}
+.pol figcaption{font-family:var(--head);font-size:1.05rem;padding:.7rem .2rem .8rem;min-height:3rem}
+.pol .st{position:absolute;right:-.6rem;top:1.2rem;z-index:2;background:var(--white);border:3px solid var(--orange);color:var(--orange);font-family:var(--head);font-size:.95rem;padding:.1rem .6rem;rotate:10deg}
+
+/* chat */
+.phone{max-width:30rem;margin:0 auto;background:var(--white);color:var(--ink);border:var(--bd);box-shadow:10px 10px 0 var(--ink)}
+.phone .hd{display:flex;align-items:center;gap:.8rem;padding:.8rem 1rem;background:var(--ink);color:var(--white)}
+.phone .av{width:2.4rem;height:2.4rem;border-radius:50%;background:var(--orange);display:grid;place-items:center;font-size:1.2rem;border:2px solid var(--white)}
+.phone .hd small{display:block;color:#9fe6a8;line-height:1.2}
+#chat{padding:1.1rem 1rem 1.4rem;display:flex;flex-direction:column;gap:.7rem;min-height:14rem}
+.bub{max-width:88%;padding:.7rem .95rem;border:2px solid var(--ink);background:var(--paper);font-size:1.05rem;line-height:1.7;white-space:pre-line;animation:pin .35s cubic-bezier(.2,1.4,.4,1) both;transform-origin:0 100%}
+.bub.me{align-self:flex-start;border-radius:1rem 1rem 1rem .2rem}
+.bub.big{background:var(--sun);font-family:var(--head);font-size:1.3rem}
+.bub.typing{display:flex;gap:.3rem;padding:.9rem 1rem}
+.bub.typing i{width:.55rem;height:.55rem;border-radius:50%;background:var(--ink);animation:dot 1s infinite}
+.bub.typing i:nth-child(2){animation-delay:.15s}.bub.typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{translate:0 -.35rem;opacity:.4}}
+@keyframes pin{from{opacity:0;scale:.7}to{opacity:1;scale:1}}
+.read{align-self:flex-end;font-size:.9rem;color:var(--blue);font-weight:700}
+
+/* love meter */
+.meter{max-width:34rem}
+.mbar{height:3.2rem;border:var(--bd);background:var(--white);position:relative;overflow:visible;box-shadow:var(--hard)}
+.mfill{height:100%;width:0;background:repeating-linear-gradient(135deg,var(--orange) 0 14px,#ff7b47 14px 28px);transition:width .25s}
+.mnum{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--head);font-size:1.4rem;color:var(--ink)}
+.mbar.broken{animation:shake .25s infinite}
+@keyframes shake{25%{translate:-3px 2px;rotate:-.6deg}75%{translate:3px -2px;rotate:.6deg}}
+.mmsg{margin:1.6rem 0 1.4rem;min-height:3.4rem;font-family:var(--head);font-size:1.3rem;line-height:1.5}
+
+/* coupons */
+.cps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:1.4rem}
+.cp{position:relative;text-align:left;background:var(--white);border:var(--bd);box-shadow:var(--hard);padding:1rem 1.1rem 1rem 1.4rem;border-left:14px dashed var(--orange);transition:transform .15s,box-shadow .15s}
+.cp:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.cp b{display:block;font-family:var(--head);font-size:1.05rem;line-height:1.4}
+.cp small{display:block;margin-top:.3rem;font-size:.95rem;color:#444}
+.cp.used{background:#cfcac0;box-shadow:none;transform:none;border-left-color:#777}
+.cp.used b{text-decoration:line-through}
+.cp.used::after{content:"ተጠቅሟል ✓";position:absolute;right:.6rem;top:.6rem;rotate:8deg;border:3px solid var(--blue);color:var(--blue);font-family:var(--head);padding:0 .5rem;background:var(--white)}
+
+/* complaint + rating */
+.box{max-width:34rem;background:var(--white);color:var(--ink);border:var(--bd);box-shadow:var(--hard);padding:1.3rem}
+textarea{width:100%;min-height:6.5rem;resize:vertical;padding:.8rem;border:var(--bd);background:var(--paper);margin-bottom:1rem}
+.verdict{margin-top:1.1rem;min-height:3.2rem;font-weight:700}
+.stars{display:flex;gap:.3rem;margin:.4rem 0 1rem}
+.stars button{font-size:2.6rem;line-height:1;color:#12121233;transition:transform .15s,color .2s;min-width:2.8rem;min-height:2.8rem}
+.stars button:hover{transform:scale(1.2) rotate(-8deg)}
+.stars button.on{color:var(--orange);text-shadow:2px 2px 0 var(--ink)}
+
+/* question */
+.ask{position:relative;min-height:27rem}
+.yn{margin-top:2.4rem;display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+#yes{font-size:1.5rem;transition:scale .35s ease,transform .12s,box-shadow .12s}
+.slot{display:inline-block;min-width:9rem;min-height:3.4rem}
+#no{z-index:3;white-space:nowrap}
+#no.fly{position:absolute}
+#yesmsg,#final{font-family:var(--head);line-height:1.35;margin-top:2rem;opacity:0;transition:opacity 1.2s ease}
+#yesmsg{font-size:clamp(1.7rem,6vw,2.8rem);color:var(--blue)}
+#final{font-size:clamp(2rem,8vw,4rem);min-height:1.3em;color:var(--sun)}
+#yesmsg.show,#final.show{opacity:1}
+.finale .sec{text-align:left}
+footer{padding:1.4rem 1rem calc(1.6rem + env(safe-area-inset-bottom));background:var(--ink);color:var(--sun);font-family:var(--head);text-align:center}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:70;display:none;place-items:center;background:#121212f2;padding:1rem;cursor:zoom-out}
+#lb.on{display:grid}
+#lb figure{text-align:center}
+#lb img{max-width:min(88vw,900px);max-height:78vh;border:8px solid var(--white);box-shadow:10px 10px 0 var(--orange)}
+#lb figcaption{margin-top:1rem;color:var(--sun);font-family:var(--head);font-size:1.2rem}
+.lbn,.lbx{position:absolute;display:grid;place-items:center;width:3rem;height:3rem;font-size:2rem;line-height:1;background:var(--white);border:var(--bd);color:var(--ink)}
+.lbn{top:50%;translate:0 -50%}.lbn.p{left:.6rem}.lbn.n{right:.6rem}
+.lbx{top:max(.8rem,env(safe-area-inset-top));right:.8rem;font-size:1.6rem}
+
+@media(max-width:600px){
+body{font-size:1.02rem}
+.id .row{grid-template-columns:6rem 1fr}
+.ask{min-height:25rem}
+}
+@media(prefers-reduced-motion:reduce){
+*{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+.rv{opacity:1;translate:0 0}
+}
+</style>
+</head>
+<body class="locked">
+<div id="bar"></div>
+
+<div id="cover">
+  <div class="win">
+    <div class="tt"><span>surprise.exe</span><span>✕</span></div>
+    <div class="bd">
+      <h1>ለአንተ የተዘጋጀ ስጦታ እየተጫነ ነው…</h1>
+      <div class="track"><div class="fill" id="fill"></div></div>
+      <p class="status" id="status" aria-live="polite">ፕሮግራሙ እየተነሳ ነው…</p>
+      <button class="btn o" id="fix">አስተካክል (ንካ)</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <header class="hero">
+    <div>
+      <h2 class="big">እወድሃለሁ!</h2>
+      <p class="sub">ይህ ሁሉ ላንተ ብቻ የተዘጋጀ ነው። ለምን? ምክንያቱም ትወደዳለህ።</p>
+      <a class="btn b go" href="#memories">ወደ ማስረጃዎቹ ውረድ ↓</a>
+    </div>
+    <div class="id" aria-label="የፍቅር መታወቂያ">
+      <div class="top">የፍቅር መታወቂያ ካርድ</div>
+      <div class="row"><b>ስም</b><span id="him"></span></div>
+      <div class="row"><b>ማዕረግ</b><span>የልቤ ንጉስ</span></div>
+      <div class="row"><b>ሁኔታ</b><span>በጣም የተወደደ</span></div>
+      <div class="row"><b>የሚያልፈው</b><span>በጭራሽ</span></div>
+      <div class="row"><b>ባለቤት</b><span id="owner"></span></div>
+      <div class="stamp">የጸደቀ</div>
+    </div>
+  </header>
+
+  <div class="tick" aria-hidden="true"><div>★ እወድሃለሁ ★ እወድሃለሁ ★ እወድሃለሁ ★ እወድሃለሁ ★ እወድሃለሁ ★ እወድሃለሁ ★ እወድሃለሁ ★ እወድሃለሁ ★</div></div>
+
+  <section id="memories">
+    <div class="sec">
+      <h2 class="h">የማስረጃ ክፍል</h2>
+      <p class="lead">አንተ ምን ያህል የተወደድክ መሆንህን የሚያሳዩ አምስት ማስረጃዎች። ለማጉላት ንካቸው።</p>
+      <div class="wall" id="wall"></div>
+    </div>
+  </section>
+
+  <section class="bg-blue">
+    <div class="sec">
+      <h2 class="h">አንድ መልእክት ደርሶሃል</h2>
+      <p class="lead">ስልኩን ተመልከት።</p>
+      <div class="phone rv">
+        <div class="hd"><div class="av">♥</div><div><b id="fromname"></b><small>በመስመር ላይ</small></div></div>
+        <div id="chat" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec meter">
+      <h2 class="h">የፍቅር መለኪያ</h2>
+      <p class="lead">ቁልፉን ደጋግመህ ንካ። ምን ያህል እንደምወድህ እንይ።</p>
+      <div class="mbar" id="mbar"><div class="mfill" id="mfill"></div><div class="mnum" id="mnum">0%</div></div>
+      <p class="mmsg" id="mmsg" aria-live="polite">ገና አልተጀመረም።</p>
+      <button class="btn o" id="charge">ፍቅር ሙላ</button>
+    </div>
+  </section>
+
+  <section class="bg-sun">
+    <div class="sec">
+      <h2 class="h">የኩፖን ቦርሳህ</h2>
+      <p class="lead">ለአንተ ብቻ የሚሰራ። አንዱን ንካና ተጠቀም።</p>
+      <div class="cps" id="cps"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec" style="display:grid;gap:3.4rem">
+      <div>
+        <h2 class="h">የቅሬታ ሳጥን</h2>
+        <p class="lead">በኔ ላይ ቅሬታ አለህ? እዚህ ጻፈው።</p>
+        <div class="box">
+          <textarea id="comp" placeholder="ቅሬታህን እዚህ ጻፍ…" aria-label="ቅሬታ"></textarea>
+          <button class="btn b" id="send">አስገባ</button>
+          <p class="verdict" id="verdict" aria-live="polite"></p>
+        </div>
+      </div>
+      <div>
+        <h2 class="h">ለእኔ ደረጃ ስጥ</h2>
+        <p class="lead">ሐቀኛ ሁን።</p>
+        <div class="box">
+          <div class="stars" id="stars" role="group" aria-label="ደረጃ"></div>
+          <p class="verdict" id="rmsg" aria-live="polite">ኮከብ ምረጥ።</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-blue ask">
+    <div class="sec">
+      <h2 class="h">ሁሌም የኔ ትሆናለህ?</h2>
+      <div class="yn" id="yn">
+        <button id="yes" class="btn o">አዎ</button>
+        <span class="slot"><button id="no" class="btn w">አይ</button></span>
+      </div>
+      <p id="yesmsg" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="bg-ink finale">
+    <div class="sec">
+      <button id="again" class="btn">አንድ የመጨረሻ ነገር</button>
+      <p id="final" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <footer>ከፍቅር ጋር ለውዱ ፍቅሬ ★</footer>
+</main>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="ፎቶ">
+  <button class="lbx" aria-label="ዝጋ">×</button>
+  <button class="lbn p" aria-label="ቀዳሚ ፎቶ">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lbn n" aria-label="ቀጣይ ፎቶ">›</button>
+</div>
+
+<script>
+/* ✏️ EDIT HERE — everything personal lives in this block.
+   GitHub Pages is case-sensitive: photos/1.jpg ≠ photos/1.JPG. */
+const CFG = {
+  him: "የኔ ንጉስ",          // his name or nickname (shown on the ID card)
+  from: "የአንቺ ስም",        // your name (ID card owner + chat header)
+  photos: ["photos/1.jpg","photos/2.jpg","photos/3.jpg","photos/4.jpg","photos/5.jpg"],
+  captions: ["ማስረጃ 1: ሳቅህ","ማስረጃ 2: እይታህ","ማስረጃ 3: ዘይቤህ","ማስረጃ 4: እኛ","ማስረጃ 5: አንተ ብቻ"],
+  stamps: ["የጸደቀ","እውነት ነው","ተረጋግጧል","ያለ ጥርጥር","ውድቅ አይሆንም"],
+  /* Chat bubbles, one per string. Use \n for a line break inside a bubble. */
+  letter: [
+    "የኔ ንጉስ፣",
+    "ምን ያህል እንደምወድህ በቃላት መግለጽ አልችልም። ግን በሕይወቴ ውስጥ ምን ያህል ትልቅ ቦታ እንዳለህ እንድታውቅ እፈልጋለሁ። አንተ የምወድህ ሰው ብቻ አይደለህም፤ ልቤን ደስተኛ የምታደርግ ልዩ ሰው ነህ።",
+    "ስላንተ ባሰብኩ ቁጥር ፈገግ እላለሁ። አንተን በማግኘቴ ደስተኛ ነኝ። ምናልባት ስሜቴን ሁልጊዜ በትክክል መግለጽ አልችል ይሆናል፤ ግን አንድ ነገር እወቅ፤ የምወድህ በእውነት ነው።",
+    "አንተን ከሌላ ሰው ጋር አልቀይርም። በደስታም በችግርም አብረን መሆን፣ መሳቅና መደጋገፍ እፈልጋለሁ።",
+    "እንደገና የመምረጥ እድል ቢኖረኝ እንኳን አንተን ነው የምመርጠው። ከቃላት በላይ እወድሃለሁ።"
+  ],
+  final: "ዛሬም ሁሌም እወድሃለሁ።"
+};
+
+const $ = s => document.querySelector(s);
+const reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const glyphs = ["♥","★","✦","♥"];
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+$("#him").textContent = CFG.him;
+$("#owner").textContent = CFG.from;
+$("#fromname").textContent = CFG.from;
+
+/* burst */
+function burst(x, y, n) {
+  if (reduce) return;
+  for (let i = 0; i < n; i++) {
+    const e = document.createElement("span");
+    e.textContent = glyphs[i % glyphs.length];
+    Object.assign(e.style, { position: "fixed", left: x + "px", top: y + "px", zIndex: 80, pointerEvents: "none",
+      color: ["#ff5a1f", "#2748ff", "#ffd23f"][i % 3], textShadow: "2px 2px 0 #121212", fontSize: (1.1 + Math.random() * 1.5) + "rem" });
+    document.body.append(e);
+    const a = Math.random() * Math.PI * 2, d = 90 + Math.random() * 220;
+    e.animate([
+      { transform: "translate(-50%,-50%) scale(.4)", opacity: 1 },
+      { transform: `translate(calc(-50% + ${Math.cos(a) * d}px),calc(-50% + ${Math.sin(a) * d - 80}px)) scale(1.1) rotate(${Math.random() * 90 - 45}deg)`, opacity: 0 }
+    ], { duration: 1200 + Math.random() * 900, easing: "cubic-bezier(.15,.8,.3,1)" }).onfinish = () => e.remove();
+  }
+}
+const mid = el => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+
+/* fake loader that "breaks" */
+(async function loader() {
+  const fill = $("#fill"), st = $("#status"), fix = $("#fix");
+  const steps = [[12, "ፍቅር እየተሰበሰበ ነው…"], [47, "ፎቶዎችህ እየተመረጡ ነው…"], [83, "ማቀፍ እየተዘጋጀ ነው…"], [99, "ትንሽ ቆይ…"]];
+  for (const [p, t] of steps) { fill.style.width = p + "%"; st.textContent = t; await sleep(reduce ? 200 : 1100); }
+  await sleep(reduce ? 200 : 1400);
+  st.innerHTML = '<span class="err">⚠ ስህተት፦ ፍቅሬ ከመጠን በላይ ነው።</span>';
+  fix.style.display = "inline-block";
+})();
+$("#fix").onclick = e => {
+  burst(...mid(e.currentTarget), 40);
+  $("#fill").style.width = "100%";
+  document.body.classList.remove("locked");
+  $("#cover").classList.add("gone");
+};
+
+/* photo wall + lightbox */
+const wall = $("#wall"), lb = $("#lb"), lbi = lb.querySelector("img"), lbc = lb.querySelector("figcaption"), ok = [];
+let cur = 0;
+const P = CFG.photos, C = CFG.captions;
+function show(i) { cur = i; lbi.src = P[i]; lbi.alt = C[i] || ""; lbc.textContent = C[i] || ""; }
+function nav(d) {
+  const L = ok.slice().sort((a, b) => a - b), p = L.indexOf(cur);
+  if (L.length) show(L[(p + d + L.length) % L.length]);
+}
+P.forEach((src, i) => {
+  const f = document.createElement("figure");
+  f.className = "pol rv"; f.tabIndex = 0;
+  f.style.setProperty("--dl", (i % 3) * .1 + "s");
+  f.innerHTML = '<span class="st"></span><div class="ph"><img decoding="async" alt=""></div><figcaption></figcaption>';
+  const img = f.querySelector("img");
+  f.querySelector(".st").textContent = CFG.stamps[i % CFG.stamps.length];
+  f.querySelector("figcaption").textContent = C[i] || "";
+  img.alt = C[i] || "";
+  img.onerror = () => { img.remove(); f.querySelector(".ph").classList.add("miss"); };
+  img.onload = () => ok.push(i);
+  img.src = src;
+  f.onclick = () => { if (img.naturalWidth) { show(i); lb.classList.add("on"); } };
+  f.onkeydown = e => { if (e.key === "Enter") f.click(); };
+  wall.append(f);
+});
+lb.onclick = e => {
+  const b = e.target.closest(".lbn");
+  if (b) nav(b.classList.contains("n") ? 1 : -1);
+  else if (!["IMG", "FIGCAPTION"].includes(e.target.tagName)) lb.classList.remove("on");
+};
+addEventListener("keydown", e => {
+  if (!lb.classList.contains("on")) return;
+  if (e.key === "Escape") lb.classList.remove("on");
+  if (e.key === "ArrowRight") nav(1);
+  if (e.key === "ArrowLeft") nav(-1);
+});
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+}), { threshold: .05 });
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+/* reading progress */
+const bar = $("#bar"); let tick = 0;
+addEventListener("scroll", () => {
+  if (tick) return; tick = 1;
+  requestAnimationFrame(() => {
+    const h = document.documentElement;
+    bar.style.transform = "scaleX(" + h.scrollTop / ((h.scrollHeight - h.clientHeight) || 1) + ")";
+    tick = 0;
+  });
+}, { passive: true });
+
+/* the letter arrives as a chat */
+const chat = $("#chat");
+let chatStarted = false;
+async function playChat() {
+  if (chatStarted) return; chatStarted = true;
+  for (const t of CFG.letter) {
+    const ty = document.createElement("div");
+    ty.className = "bub me typing"; ty.innerHTML = "<i></i><i></i><i></i>";
+    chat.append(ty);
+    await sleep(reduce ? 100 : Math.min(2200, 700 + t.length * 14));
+    ty.remove();
+    const b = document.createElement("div");
+    b.className = "bub me"; b.textContent = t;
+    chat.append(b);
+    await sleep(reduce ? 50 : 350);
+  }
+  const r = document.createElement("div");
+  r.className = "read"; r.textContent = "✓✓ ተነበበ";
+  chat.append(r);
+}
+new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { playChat(); o.disconnect(); } }), { threshold: .35 }).observe($(".phone"));
+
+/* love meter that breaks */
+let pct = 0;
+const mbar = $("#mbar"), mfill = $("#mfill"), mnum = $("#mnum"), mmsg = $("#mmsg");
+const LV = [[0, "ገና አልተጀመረም።"], [10, "ጀምረናል… ብዙ ይቀራል።"], [30, "ጥሩ እየሄደ ነው።"], [60, "ልቤ እየፈጠነ ነው።"], [100, "ሞላ! ግን አላበቃም…"],
+  [150, "መለኪያው መሰንጠቅ ጀመረ!"], [250, "ስህተት፦ ከመለኪያው አቅም በላይ ነው።"], [400, "∞ — ተወው፣ መለካት አይቻልም 😌"]];
+$("#charge").onclick = e => {
+  pct += 6 + Math.random() * 10 + pct * .06;
+  mfill.style.width = Math.min(pct, 100) + "%";
+  mbar.classList.toggle("broken", pct > 150);
+  mnum.textContent = pct >= 400 ? "∞" : Math.round(pct) + "%";
+  mmsg.textContent = LV.filter(l => pct >= l[0]).pop()[1];
+  burst(...mid(e.currentTarget), pct > 100 ? 10 : 3);
+};
+
+/* coupons */
+[["አንድ ረጅም ማቀፍ 🤗", "የሚሰራው በማንኛውም ሰዓት።"], ["ፊልም የመምረጥ መብት 🎬", "ያለ ክርክር፤ እኔ አልቃወምም።"],
+ ["አንድ ምግብ በኔ ወጪ 🍽", "ሬስቶራንቱን ግን አንተ ምረጥ።"], ["ሳላቋርጥህ የማዳመጥ ቀን 🎧", "ቢያንስ ለአንድ ሰዓት።"],
+ ["ያለ ምክንያት ይቅርታ 🏳️", "አንድ ጊዜ ብቻ፤ በጥበብ ተጠቀም።"], ["የራስህ ፍጹም ቀን 👑", "ዛሬ ንጉሱ አንተ ነህ።"]
+].forEach(([t, s]) => {
+  const b = document.createElement("button");
+  b.className = "cp"; b.innerHTML = "<b></b><small></small>";
+  b.querySelector("b").textContent = t; b.querySelector("small").textContent = s;
+  b.onclick = () => {
+    if (b.classList.contains("used")) { b.querySelector("small").textContent = "ቀድሞ ተጠቅመሃል፤ ቆይ ደግሞ ጠይቀኝ 😏"; return; }
+    b.classList.add("used"); b.querySelector("small").textContent = "ተጠቅሟል! ለእኔ መንገር እንዳትረሳ።";
+    burst(...mid(b), 25);
+  };
+  $("#cps").append(b);
+});
+
+/* complaint box: always rejected */
+let appealed = false;
+$("#send").onclick = async e => {
+  const v = $("#verdict"), btn = e.currentTarget;
+  if (btn.disabled) return;
+  btn.disabled = true;
+  v.textContent = "ቅሬታህ እየተመረመረ ነው…"; await sleep(reduce ? 100 : 1500);
+  v.textContent = "ቅሬታው ለጠቅላይ ፍርድ ቤት ተላከ…"; await sleep(reduce ? 100 : 1500);
+  v.innerHTML = "";
+  const p = document.createElement("span");
+  p.textContent = "ውሳኔ፦ ቅሬታህ ውድቅ ተደርጓል። ምክንያት፦ እኔ በጣም እወድሃለሁ 😌 ";
+  const a = document.createElement("button");
+  a.className = "btn w"; a.style.cssText = "margin-top:.8rem;display:block;font-size:.95rem;padding:.5rem 1rem;box-shadow:4px 4px 0 #121212";
+  a.textContent = "ይግባኝ";
+  a.onclick = () => { p.textContent = "ይግባኙም ውድቅ ነው 😂 ሌላ ቅሬታ ካለህ በፍቅር ታዘህ።"; a.remove(); btn.disabled = false; $("#comp").value = ""; };
+  v.append(p, a);
+};
+
+/* rating: only 5 stars exist */
+const stars = $("#stars");
+for (let i = 1; i <= 5; i++) {
+  const b = document.createElement("button");
+  b.textContent = "★"; b.setAttribute("aria-label", i + " ኮከብ");
+  b.onclick = () => {
+    stars.querySelectorAll("button").forEach(s => s.classList.add("on"));
+    $("#rmsg").textContent = i < 5 ? "እርግጠኛ ነህ? ስርዓቱ ወደ 5 ኮከብ አስተካከለው 😏" : "ትክክለኛ ውሳኔ። ጥሩ ጣዕም አለህ።";
+    burst(...mid(b), 14);
+  };
+  stars.append(b);
+}
+
+/* final surprise */
+$("#again").onclick = e => {
+  burst(...mid(e.currentTarget), 70);
+  const f = $("#final"); f.textContent = CFG.final; f.classList.add("show");
+};
+
+/* the question (the No button runs away) */
+const yes = $("#yes"), no = $("#no"), ask = $(".ask");
+const NOS = ["እርግጠኛ ነህ?", "እንደገና ሞክር", "ጣትህ ተሳሳተ 😏", "ቁልፉ ሸሸ!", "ተው በቃ", "አዎን ንካ!"];
+let dodges = 0;
+function dodge(e) {
+  if (e) e.preventDefault();
+  no.classList.add("fly");
+  no.textContent = NOS[dodges % NOS.length];
+  dodges++;
+  const w = no.offsetWidth, h = no.offsetHeight;
+  no.style.left = (10 + Math.random() * Math.max(0, ask.clientWidth - w - 20)) + "px";
+  no.style.top = (ask.clientHeight * .6 + Math.random() * Math.max(0, ask.clientHeight * .3 - h)) + "px";
+  yes.style.scale = Math.min(1 + dodges * .1, 1.7);
+}
+["pointerenter", "pointerdown", "click", "focus"].forEach(ev => no.addEventListener(ev, dodge));
+yes.onclick = () => {
+  $("#yn").style.display = "none";
+  const m = $("#yesmsg"); m.textContent = "ለዘላለም ይሁን። ቃላት ከሚይዙት በላይ እወድሃለሁ።"; m.classList.add("show");
+  burst(...mid(yes), 80);
+  [400, 900, 1500].forEach(t => setTimeout(() => burst(innerWidth * (.2 + Math.random() * .6), innerHeight * (.25 + Math.random() * .4), 50), t));
+};
+</script>
+</body>
+</html>
